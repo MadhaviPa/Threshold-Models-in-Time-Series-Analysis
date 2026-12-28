@@ -97,7 +97,6 @@ threshold-time-series-models/
 ├── code/
 ├── data/
 └── report/
-    └── threshold-time-series-models.pdf
 ~~~
 
 The report contains figures, diagnostic outputs and R code excerpts. Original analysis scripts, package versions, simulation seeds, Tesla data source and sample dates will be documented before an executable replication workflow is claimed.
