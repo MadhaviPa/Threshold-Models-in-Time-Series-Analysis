@@ -1,0 +1,33 @@
+# R and RStudio local files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj.user
+
+# Python environments and caches (if added later)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.Renviron
+credentials.json
+
+# Research data directories (local only)
+**/data/raw/
+**/data/processed/
+**/data/private/
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
